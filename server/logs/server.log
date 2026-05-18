@@ -1,0 +1,200 @@
+2025-12-30 09:01:10,783 [INFO] [MainThread] Server starting...
+2025-12-30 09:01:10,784 [INFO] [MainThread] Listening on ('127.0.0.1', 8998), max_conn=1000
+2025-12-30 09:01:29,772 [INFO] [MainThread] Accepted client 1 from ('127.0.0.1', 53838)
+2025-12-30 09:01:29,772 [INFO] [Thread-1] Connection 1 started
+2025-12-30 09:01:46,011 [INFO] [MainThread] Accepted client 2 from ('127.0.0.1', 53841)
+2025-12-30 09:01:46,012 [INFO] [Thread-2] Connection 2 started
+2025-12-30 09:02:42,619 [INFO] [Thread-1] GET item 00001
+2025-12-30 09:02:44,790 [INFO] [Thread-2] GET item 00001
+2025-12-30 09:02:59,986 [INFO] [Thread-1] GET item 00002
+2025-12-30 09:03:02,033 [INFO] [Thread-2] GET item 00002
+2025-12-30 09:03:18,949 [INFO] [Thread-1] GET item 00003
+2025-12-30 09:03:21,257 [INFO] [Thread-2] GET item 00003
+2025-12-30 09:03:34,301 [INFO] [Thread-1] ADD item 00009
+2025-12-30 09:03:34,302 [INFO] [Thread-1] WRITE item 00009
+2025-12-30 09:03:40,501 [INFO] [Thread-2] GET item 00009
+2025-12-30 09:04:03,860 [INFO] [Thread-2] UPDATE item 00009
+2025-12-30 09:04:03,860 [INFO] [Thread-2] WRITE item 00009
+2025-12-30 09:04:08,598 [INFO] [Thread-1] GET item 00009
+2025-12-30 09:05:43,865 [WARNING] [Thread-2] Connection 2 timeout
+2025-12-30 09:05:43,865 [INFO] [Thread-2] Connection 2 closed, total=237.85s
+2025-12-30 09:05:48,613 [WARNING] [Thread-1] Connection 1 timeout
+2025-12-30 09:05:48,613 [INFO] [Thread-1] Connection 1 closed, total=258.84s
+2025-12-30 09:10:44,146 [INFO] [MainThread] Server starting...
+2025-12-30 09:10:44,146 [INFO] [MainThread] Listening on ('127.0.0.1', 8998), max_conn=1000
+2025-12-30 09:14:07,337 [INFO] [MainThread] Accepted client 1 from ('127.0.0.1', 50709)
+2025-12-30 09:14:07,337 [INFO] [Thread-1] Connection 1 started
+2025-12-30 09:14:44,791 [INFO] [MainThread] Accepted client 2 from ('127.0.0.1', 50719)
+2025-12-30 09:14:44,791 [INFO] [Thread-2] Connection 2 started
+2025-12-30 09:15:06,878 [INFO] [Thread-1] GET item 00001
+2025-12-30 09:16:17,151 [INFO] [Thread-2] GET item 00001
+2025-12-30 09:16:50,118 [INFO] [Thread-1] ADD item 000010
+2025-12-30 09:16:50,122 [INFO] [Thread-1] WRITE item 000010
+2025-12-30 09:16:55,398 [INFO] [Thread-2] GET item 000010
+2025-12-30 09:17:01,320 [WARNING] [Thread-2] DELETE item 000010
+2025-12-30 09:17:05,482 [INFO] [Thread-1] GET item 000010
+2025-12-30 09:17:15,694 [INFO] [Thread-1] Connection 1 closed, total=188.36s
+2025-12-30 09:17:16,920 [INFO] [Thread-2] Connection 2 closed, total=152.13s
+2025-12-30 09:46:05,677 [INFO] [MainThread] Server starting...
+2025-12-30 09:46:05,678 [INFO] [MainThread] Listening on ('127.0.0.1', 8998), max_conn=1000
+2025-12-30 09:46:21,078 [INFO] [MainThread] Accepted client 1 from ('127.0.0.1', 60176)
+2025-12-30 09:46:21,078 [INFO] [Thread-1] Connection 1 started
+2025-12-30 09:46:47,498 [INFO] [MainThread] Accepted client 2 from ('127.0.0.1', 54516)
+2025-12-30 09:46:47,499 [INFO] [Thread-2] Connection 2 started
+2025-12-30 09:47:05,010 [INFO] [Thread-1] GET item 00001
+2025-12-30 09:47:08,232 [INFO] [Thread-2] GET item 00001
+2025-12-30 09:47:35,439 [INFO] [Thread-1] ADD item 000010
+2025-12-30 09:47:35,439 [INFO] [Thread-1] WRITE item 000010
+2025-12-30 09:47:42,769 [INFO] [Thread-2] GET item 000010
+2025-12-30 09:48:10,698 [INFO] [Thread-1] GET item 000010
+2025-12-30 09:48:38,157 [INFO] [Thread-1] UPDATE item 000010
+2025-12-30 09:48:38,157 [INFO] [Thread-1] WRITE item 000010
+2025-12-30 09:48:41,816 [INFO] [Thread-1] GET item 000010
+2025-12-30 09:49:11,169 [INFO] [Thread-1] GET item 000010
+2025-12-30 09:49:18,763 [INFO] [Thread-1] UPDATE item 000010
+2025-12-30 09:49:18,764 [INFO] [Thread-1] WRITE item 000010
+2025-12-30 09:49:22,437 [INFO] [Thread-1] GET item 000010
+2025-12-30 09:49:52,488 [INFO] [Thread-1] ADD item 000011
+2025-12-30 09:49:52,488 [INFO] [Thread-1] WRITE item 000011
+2025-12-30 09:49:56,034 [INFO] [Thread-1] GET item 000011
+2025-12-30 09:50:19,901 [ERROR] [Thread-2] Connection 2 error: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+Traceback (most recent call last):
+  File "D:\CN-PJ-main\server\server_main.py", line 22, in run
+    buf = connection.recv(MAXSIZE_BUFF)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2025-12-30 09:50:19,902 [INFO] [Thread-2] Connection 2 closed, total=212.40s
+2025-12-30 09:51:03,292 [INFO] [MainThread] Server starting...
+2025-12-30 09:51:03,294 [INFO] [MainThread] Listening on ('127.0.0.1', 8998), max_conn=1000
+2025-12-30 09:51:19,400 [INFO] [MainThread] Accepted client 1 from ('127.0.0.1', 64877)
+2025-12-30 09:51:19,400 [INFO] [Thread-1] Connection 1 started
+2025-12-30 09:51:37,824 [INFO] [MainThread] Accepted client 2 from ('127.0.0.1', 64882)
+2025-12-30 09:51:37,824 [INFO] [Thread-2] Connection 2 started
+2025-12-30 09:52:10,132 [INFO] [Thread-1] ADD item 000012
+2025-12-30 09:52:10,132 [INFO] [Thread-1] WRITE item 000012
+2025-12-30 09:52:13,667 [INFO] [Thread-1] GET item 000012
+2025-12-30 09:52:20,553 [INFO] [Thread-1] Connection 1 closed, total=61.15s
+2025-12-30 09:52:21,483 [INFO] [Thread-2] Connection 2 closed, total=43.66s
+2025-12-30 10:40:25,562 [INFO] [MainThread] Server starting...
+2025-12-30 10:40:25,562 [INFO] [MainThread] Listening on ('127.0.0.1', 8998), max_conn=1000
+2025-12-30 10:40:40,534 [INFO] [MainThread] Accepted client 1 from ('127.0.0.1', 54902)
+2025-12-30 10:40:40,534 [INFO] [Thread-1] Connection 1 started
+2025-12-30 10:40:58,233 [INFO] [MainThread] Accepted client 2 from ('127.0.0.1', 54910)
+2025-12-30 10:40:58,233 [INFO] [Thread-2] Connection 2 started
+2025-12-30 10:41:18,422 [INFO] [Thread-1] GET item 00001
+2025-12-30 10:41:46,851 [INFO] [Thread-1] ADD item 000012
+2025-12-30 10:42:09,933 [INFO] [Thread-1] ADD item 000013
+2025-12-30 10:42:09,933 [INFO] [Thread-1] WRITE item 000013
+2025-12-30 10:42:18,476 [INFO] [Thread-2] GET item 000013
+2025-12-30 10:43:00,346 [INFO] [Thread-1] UPDATE item 000013
+2025-12-30 10:43:00,347 [INFO] [Thread-1] WRITE item 000013
+2025-12-30 10:43:02,924 [INFO] [Thread-2] GET item 000013
+2025-12-30 10:43:10,131 [ERROR] [Thread-1] Connection 1 error: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+Traceback (most recent call last):
+  File "D:\CN-PJ-main\server\server_main.py", line 22, in run
+    buf = connection.recv(MAXSIZE_BUFF)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2025-12-30 10:43:10,131 [INFO] [Thread-1] Connection 1 closed, total=149.60s
+2025-12-30 10:43:11,008 [ERROR] [Thread-2] Connection 2 error: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+Traceback (most recent call last):
+  File "D:\CN-PJ-main\server\server_main.py", line 22, in run
+    buf = connection.recv(MAXSIZE_BUFF)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2025-12-30 10:43:11,009 [INFO] [Thread-2] Connection 2 closed, total=132.78s
+2025-12-30 10:46:14,501 [INFO] [MainThread] Server starting...
+2025-12-30 10:46:14,501 [INFO] [MainThread] Listening on ('127.0.0.1', 8998), max_conn=1000
+2025-12-30 10:46:32,673 [INFO] [MainThread] Accepted client 1 from ('127.0.0.1', 51416)
+2025-12-30 10:46:32,673 [INFO] [Thread-1] Connection 1 started
+2025-12-30 10:46:39,683 [INFO] [Thread-1] GET item 00001
+2025-12-30 10:46:39,683 [ERROR] [Thread-1] READ failed id=00001: [Errno 2] No such file or directory: '.\\data\\student\\00001\\00001.jpg'
+Traceback (most recent call last):
+  File "D:\CN-PJ-main\server\server_handler.py", line 40, in read_item
+    with open(item_path + f'{item_id}.jpg', "rb") as img:
+FileNotFoundError: [Errno 2] No such file or directory: '.\\data\\student\\00001\\00001.jpg'
+2025-12-30 10:47:11,707 [INFO] [Thread-1] GET item 00001
+2025-12-30 10:49:25,714 [INFO] [Thread-1] GET item 00002
+2025-12-30 10:50:10,491 [INFO] [Thread-1] GET item 00002
+2025-12-30 10:50:18,977 [INFO] [Thread-1] GET item 00001
+2025-12-30 10:50:48,431 [INFO] [Thread-1] ADD item 01
+2025-12-30 10:50:48,432 [INFO] [Thread-1] WRITE item 01
+2025-12-30 10:51:01,349 [INFO] [Thread-1] ADD item 02
+2025-12-30 10:51:01,349 [INFO] [Thread-1] WRITE item 02
+2025-12-30 10:51:13,981 [INFO] [Thread-1] ADD item 03
+2025-12-30 10:51:13,982 [INFO] [Thread-1] WRITE item 03
+2025-12-30 10:51:26,648 [INFO] [Thread-1] ADD item 04
+2025-12-30 10:51:26,652 [INFO] [Thread-1] WRITE item 04
+2025-12-30 10:51:31,906 [INFO] [Thread-1] GET item 04
+2025-12-30 10:51:36,459 [INFO] [Thread-1] GET item 03
+2025-12-30 10:51:46,077 [INFO] [Thread-1] GET item 02
+2025-12-30 10:53:47,814 [INFO] [Thread-1] ADD item 05
+2025-12-30 10:53:47,815 [INFO] [Thread-1] WRITE item 05
+2025-12-30 10:54:12,121 [WARNING] [Thread-1] DELETE item 05
+2025-12-30 10:54:55,325 [INFO] [Thread-1] ADD item 05
+2025-12-30 10:54:55,325 [INFO] [Thread-1] WRITE item 05
+2025-12-30 10:55:30,548 [INFO] [Thread-1] UPDATE item 05
+2025-12-30 10:55:30,558 [INFO] [Thread-1] WRITE item 05
+2025-12-30 10:55:47,783 [WARNING] [Thread-1] DELETE item 05
+2025-12-31 09:54:09,319 [INFO] [MainThread] Server starting...
+2025-12-31 09:54:09,319 [INFO] [MainThread] Listening on ('127.0.0.1', 8998), max_conn=1000
+2025-12-31 09:54:28,484 [INFO] [MainThread] Accepted client 1 from ('127.0.0.1', 62885)
+2025-12-31 09:54:28,489 [INFO] [Thread-1] Connection 1 started
+2025-12-31 09:54:47,731 [ERROR] [Thread-1] Connection 1 error: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+Traceback (most recent call last):
+  File "D:\CN-PJ-main\server\server_main.py", line 22, in run
+    buf = connection.recv(MAXSIZE_BUFF)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2025-12-31 09:54:47,731 [INFO] [Thread-1] Connection 1 closed, total=19.24s
+2025-12-31 09:55:04,054 [INFO] [MainThread] Accepted client 2 from ('127.0.0.1', 62386)
+2025-12-31 09:55:04,054 [INFO] [Thread-2] Connection 2 started
+2025-12-31 09:55:28,543 [INFO] [MainThread] Accepted client 3 from ('127.0.0.1', 49388)
+2025-12-31 09:55:28,543 [INFO] [Thread-3] Connection 3 started
+2025-12-31 09:58:00,231 [INFO] [Thread-2] GET item 08
+2025-12-31 09:58:19,014 [WARNING] [Thread-2] DELETE item 08
+2025-12-31 09:58:34,155 [ERROR] [Thread-2] Connection 2 error: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+Traceback (most recent call last):
+  File "D:\CN-PJ-main\server\server_main.py", line 22, in run
+    buf = connection.recv(MAXSIZE_BUFF)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2025-12-31 09:58:34,155 [INFO] [Thread-2] Connection 2 closed, total=210.10s
+2025-12-31 09:58:35,357 [ERROR] [Thread-3] Connection 3 error: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+Traceback (most recent call last):
+  File "D:\CN-PJ-main\server\server_main.py", line 22, in run
+    buf = connection.recv(MAXSIZE_BUFF)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2025-12-31 09:58:35,357 [INFO] [Thread-3] Connection 3 closed, total=186.81s
+2026-01-03 23:08:00,704 [INFO] [MainThread] Server starting...
+2026-01-03 23:08:00,704 [INFO] [MainThread] Listening on ('127.0.0.1', 8998), max_conn=1000
+2026-01-03 23:08:30,602 [INFO] [MainThread] Accepted client 1 from ('127.0.0.1', 54056)
+2026-01-03 23:08:30,602 [INFO] [Thread-1] Connection 1 started
+2026-01-03 23:08:50,558 [INFO] [MainThread] Accepted client 2 from ('127.0.0.1', 53970)
+2026-01-03 23:08:50,558 [INFO] [Thread-2] Connection 2 started
+2026-01-03 23:08:58,022 [INFO] [Thread-1] GET item 01
+2026-01-03 23:09:04,945 [INFO] [Thread-1] GET item 02
+2026-01-03 23:09:08,561 [INFO] [Thread-1] GET item 03
+2026-01-03 23:09:12,315 [INFO] [Thread-1] GET item 04
+2026-01-03 23:09:23,113 [INFO] [Thread-1] GET item 05
+2026-01-03 23:09:36,465 [INFO] [Thread-1] ADD item 05
+2026-01-03 23:09:36,465 [INFO] [Thread-1] WRITE item 05
+2026-01-03 23:09:36,468 [ERROR] [Thread-1] Connection 1 error: 'utf-8' codec can't decode byte 0xce in position 3: invalid continuation byte
+Traceback (most recent call last):
+  File "D:\Student_http\server\server_main.py", line 26, in run
+    status_code, instr, item_info = request_parsing(buf)
+  File "D:\Student_http\server\server_shttp.py", line 83, in request_parsing
+    head = bytes.decode(mess[:HEAD_LENGTH])
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xce in position 3: invalid continuation byte
+2026-01-03 23:09:36,468 [INFO] [Thread-1] Connection 1 closed, total=65.87s
+2026-01-03 23:09:51,502 [INFO] [Thread-2] ADD item 06
+2026-01-03 23:09:51,504 [INFO] [Thread-2] WRITE item 06
+2026-01-03 23:10:54,826 [INFO] [Thread-2] GET item 05
+2026-01-03 23:11:20,735 [INFO] [Thread-2] UPDATE item 05
+2026-01-03 23:11:20,735 [INFO] [Thread-2] WRITE item 05
+2026-01-03 23:11:29,235 [INFO] [Thread-2] GET item 05
+2026-01-03 23:11:43,372 [INFO] [Thread-2] ADD item 06
+2026-01-03 23:12:18,147 [INFO] [Thread-2] GET item 06
+2026-01-03 23:12:25,962 [WARNING] [Thread-2] DELETE item 06
+2026-01-03 23:12:42,745 [WARNING] [Thread-2] DELETE item 05
+2026-01-03 23:12:47,716 [ERROR] [Thread-2] Connection 2 error: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+Traceback (most recent call last):
+  File "D:\Student_http\server\server_main.py", line 22, in run
+    buf = connection.recv(MAXSIZE_BUFF)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2026-01-03 23:12:47,716 [INFO] [Thread-2] Connection 2 closed, total=237.16s
